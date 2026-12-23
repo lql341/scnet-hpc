@@ -18,7 +18,7 @@ python3 scripts/scnet.py --version
 - Publish only from successful validation runs triggered by pushes to `main`.
 <!-- scnet-release:end -->
 
-`scnet-hpc` is a Codex and Claude Code skill for operating SCNet HPC clusters through
+`scnet-hpc` is a Codex skill for operating SCNet HPC clusters through
 profile-based SSH, SCNet OpenAPI, and pluggable future backends. It complements the [SCNet desktop client](https://www.scnet.cn/ui/mall/client/download),
 which provides official downloads for Windows 10+, macOS 12 Monterey+ (ARM and x86), and
 Android preview builds.
@@ -136,7 +136,6 @@ Installation modes:
 ```bash
 ./scripts/install.sh --project  # Install into the current project
 ./scripts/install.sh --codex    # Select the Codex skill directory
-./scripts/install.sh --claude   # Select the Claude Code skill directory
 ./scripts/install.sh --link     # Link the repository for local development
 ```
 
@@ -382,9 +381,9 @@ while replacing identifying infrastructure details with placeholders.
 
 ## License
 
-This project is released under the [MIT License](LICENSE). Subject to the license terms, the software may be used, copied, modified, merged, published, sublicensed, and distributed, including for commercial purposes.
+This project is released under [MITNC-1.0](LICENSE). Subject to the license terms, the software may be used, copied, modified, merged, published, sublicensed, and distributed, including for commercial purposes.
 
-Redistributions must retain the copyright notice and the MIT license notice. The software is provided “as is,” without warranties of any kind; users are responsible for evaluating the suitability and risks of the code, scripts, cluster profiles, and generated outputs for their own environment.
+Redistributions must retain the copyright notice and the MITNC-1.0 license notice. The software is provided “as is,” without warranties of any kind; users are responsible for evaluating the suitability and risks of the code, scripts, cluster profiles, and generated outputs for their own environment.
 
 ## Versioning
 

@@ -18,7 +18,7 @@ python3 scripts/scnet.py --version
 - 仅由 `main` 分支推送后的成功校验触发自动发版。
 <!-- scnet-release:end -->
 
-`scnet-hpc` 是一个面向 Codex 和 Claude Code 的 SCNet 超算集群技能，通过基于 profile
+`scnet-hpc` 是一个面向 Codex 的 SCNet 超算集群技能，通过基于 profile
 的 SSH、SCNet OpenAPI 和可插拔 backend 完成集群连接、资源申请、作业生成、运行诊断
 和加速器兼容性验证。需要图形客户端时，可从
 [SCNet 客户端下载页](https://www.scnet.cn/ui/mall/client/download) 获取官方版本。
@@ -131,7 +131,6 @@ cd scnet-hpc
 ```bash
 ./scripts/install.sh --project  # 安装到当前项目
 ./scripts/install.sh --codex    # 安装到 Codex skills 目录
-./scripts/install.sh --claude   # 安装到 Claude Code skills 目录
 ./scripts/install.sh --link     # 开发模式：链接当前仓库
 ```
 
@@ -363,9 +362,9 @@ python3 tests/test-backends.py
 
 ## 许可证
 
-本项目采用 [MIT License](LICENSE) 开源。除许可证正文另有规定外，使用者可以自由使用、复制、修改、合并、发布、再许可和销售本项目及其衍生作品。
+本项目采用 [MITNC-1.0](LICENSE) 发布。除许可证正文另有规定外，使用者可以自由使用、复制、修改、合并、发布、再许可和销售本项目及其衍生作品。
 
-再发布本项目或其重要组成部分时，应保留版权声明和 MIT 许可声明。本项目按“现状”提供，不对适销性、特定用途适用性或不侵权作任何明示或默示保证；使用者应自行评估代码、脚本、集群配置和生成结果的适用性及风险。
+再发布本项目或其重要组成部分时，应保留版权声明和 MITNC-1.0 许可声明。本项目按“现状”提供，不对适销性、特定用途适用性或不侵权作任何明示或默示保证；使用者应自行评估代码、脚本、集群配置和生成结果的适用性及风险。
 
 ## 版本管理
 
